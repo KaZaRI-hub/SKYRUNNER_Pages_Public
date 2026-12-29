@@ -93,8 +93,28 @@ body {
 		<link id="-gd-engine-icon" rel="icon" type="image/png" href="index.icon.png" />
 <link rel="apple-touch-icon" href="index.apple-touch-icon.png"/>
 
-	</head>
+	<style>
+#supported-languages {
+	position: fixed; top: max(6px, env(safe-area-inset-top)); left: 50%; transform: translateX(-50%);
+	z-index: 5; width: max-content; max-width: 94vw; box-sizing: border-box; padding: .42em 1em;
+	font: 600 clamp(12px, 1.4vw, 19px)/1.45 system-ui, sans-serif; text-align: center;
+	color: #d8e8f6; background: rgba(6,19,36,.93); border-bottom: 2px solid #63d9f6;
+	pointer-events: none; user-select: none;
+}
+#supported-languages b {color: #81eeff; white-space: nowrap}
+#supported-languages b::before {content: " · "; margin: 0 .4em; color: #ff9b50}
+@media (max-width: 590px) {
+	#supported-languages {font-size: clamp(10px, 3vw, 14px); padding: .25em .65em}
+	#supported-languages b {display: block}
+	#supported-languages b::before {content: none}
+}
+</style>
+</head>
 	<body>
+		<aside id="supported-languages" aria-label="Supported languages">
+			<span>지원 언어 / Supported languages / 対応言語</span>
+			<b>日本語 / 한국어 / English</b>
+		</aside>
 		<canvas id="canvas">
 			Your browser does not support the canvas tag.
 		</canvas>
@@ -111,7 +131,7 @@ body {
 
 		<script src="index.js"></script>
 		<script>
-const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":true,"fileSizes":{"index.pck":17299496,"index.wasm":38034280},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":true,"fileSizes":{"index.pck":21758200,"index.wasm":38034280},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
 const GODOT_THREADS_ENABLED = false;
 const engine = new Engine(GODOT_CONFIG);
 
