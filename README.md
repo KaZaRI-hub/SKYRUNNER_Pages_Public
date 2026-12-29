@@ -2,7 +2,7 @@
 
 **지원 언어 / Supported languages / 対応言語　·　日本語 / 한국어 / English**
 
-**[▶ 브라우저에서 바로 플레이](https://kazari-hub.github.io/SKYRUNNER_Pages_Public/)** · 웹판 v1.0.27
+**[▶ 브라우저에서 바로 플레이](https://kazari-hub.github.io/SKYRUNNER_Pages_Public/)** · 웹판 v1.0.28
 
 SKYRUNNER는 적의 탄막을 피하며 전투기를 조종하는 **1인용 세로 스크롤 슈팅 게임**입니다. 무기와 코어를 강화해 10라운드의 최종 보스를 격파하세요.
 
